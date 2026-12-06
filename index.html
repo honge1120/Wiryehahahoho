@@ -8810,7 +8810,7 @@
         <div class="grid-2" style="margin-bottom:10px;">
           <div>
             <label style="font-size:11px;font-weight:800;color:var(--ink-3);">👶 아기 태명</label>
-            <input type="text" id="setNickInp" class="app-input" style="margin-top:4px;" value="여름이" />
+            <input type="text" id="setNickInp" class="app-input" style="margin-top:4px;" value="한방이" />
           </div>
           <div>
             <label style="font-size:11px;font-weight:800;color:var(--ink-3);">📅 출산 예정일</label>
@@ -8934,7 +8934,7 @@
     const CHAPTER_MAP = {"ch1": ["c01", "c02", "c03", "c05", "c06", "c09", "c77", "c04", "c78"], "ch2": ["c10", "c07", "c08", "c53", "c54", "c67", "c79", "c81", "c11", "c12", "c80", "c82", "c66"], "ch3": ["c13", "c55", "c83", "c14", "c15", "c49", "c68", "c84", "c85", "c86", "c16"], "ch4": ["c89", "c19", "c18", "c87", "c50", "c56", "c17", "c88", "c20", "c21", "c22"], "ch5": ["c69", "c90", "c23", "c91"], "ch6": ["c24", "c92", "c51", "c57", "c71", "c25", "c26", "c58", "c70", "c93", "c95"], "ch7": ["c27", "c94", "c96", "c28"], "ch8": ["c29", "c33", "c30", "c31", "c72", "c59", "c97", "c52"], "ch9": ["c32", "c34", "c35", "c101", "c36", "c60", "c61", "c98", "c99", "c73", "c100"], "ch10": ["c62", "c37", "c38", "c39", "c41", "c42", "c43", "c102", "c105", "c40", "c44", "c104", "c106"], "ch11": ["c63", "c45", "c75", "c65", "c74", "c46", "c103", "c64", "c47", "c48", "c108", "c107", "c76"]};
 
     const DEFAULT_STATE = {
-      babyNickname: '여름이',
+      babyNickname: '한방이',
       dueDate: '2027-07-24',
       diagCarePriority: 'high_risk_nicu',
       diagPostpartumStyle: 'bundang_medical',
@@ -9431,7 +9431,7 @@
       const curW = days >= 0 ? Math.floor(days / 7) : 6;
       const curD = days >= 0 ? (days % 7) : 4;
 
-      document.getElementById('homeMeetHeadline').textContent = `${state.babyNickname || '여름이'}와 만난 지`;
+      document.getElementById('homeMeetHeadline').textContent = `${state.babyNickname || '한방이'}와 만난 지`;
       document.getElementById('homeWeekTxt').textContent = (days >= 0 && days <= 294) ? `${curW}주 ${curD}일차` : `D-${Math.max(0, dDay)}`;
       document.getElementById('homeDdayTxt').textContent = dDay >= 0 ? `D-${dDay}` : `D+${Math.abs(dDay)}`;
 
@@ -10181,7 +10181,7 @@
 
       // Settings & Download Actions
       document.getElementById('applySettingsBtn').onclick = () => {
-        state.babyNickname = document.getElementById('setNickInp').value.trim() || '여름이';
+        state.babyNickname = document.getElementById('setNickInp').value.trim() || '한방이';
         state.dueDate = document.getElementById('setDueInp').value || '2027-07-24';
         state.momWage = Number(document.getElementById('setMomWageInp').value) || 450;
         state.dadWage = Number(document.getElementById('setDadWageInp').value) || 480;
