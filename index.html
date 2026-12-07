@@ -1440,6 +1440,128 @@
     }
     .fb-status-pill.is-live { background: #dcfce7; color: #15803d; }
     .fb-status-pill.is-warn { background: #fef3c7; color: #b45309; }
+
+    /* ==================== NC HQ BENEFITS GUIDE STYLES ==================== */
+    .chip-grid-3 {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px;
+      padding: 2px 12px 10px;
+    }
+    #benr-nc:checked ~ .chip-grid-3 label[for="benr-nc"],
+    #benr-corp:checked ~ .chip-grid-3 label[for="benr-corp"],
+    #benr-ins:checked ~ .chip-grid-3 label[for="benr-ins"] {
+      background: var(--ink-1); border-color: var(--ink-1); color: #fff;
+    }
+    #benr-nc:checked ~ #benp-nc { display: block; animation: tabFade 0.15s ease; }
+
+    .nc-hero-card {
+      background: linear-gradient(135deg, #2b1d5e 0%, #4c2d9c 60%, #6741d9 100%);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 15px 16px;
+      margin: 0 0 10px;
+      box-shadow: 0 8px 22px rgba(76, 45, 156, 0.22);
+    }
+    .nc-hero-meta {
+      font-size: 10.5px; color: rgba(255,255,255,0.82); margin-top: 6px; line-height: 1.45;
+    }
+    .nc-step0-card {
+      background: #fffbeb;
+      border: 1.5px solid #fcd34d;
+      border-radius: 18px;
+      padding: 13px 14px;
+      margin: 0 0 10px;
+    }
+    .nc-path-pill {
+      display: inline-block;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 4px 8px;
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--purple);
+      margin: 4px 0;
+      line-height: 1.4;
+      word-break: break-all;
+    }
+    .nc-acc {
+      background: #ffffff;
+      border: 1.5px solid var(--line-soft);
+      border-radius: 18px;
+      margin: 0 0 9px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+      overflow: hidden;
+    }
+    .nc-acc-sum {
+      padding: 13px 14px;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      cursor: pointer; user-select: none;
+    }
+    .nc-acc-sum-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .nc-acc-num {
+      width: 24px; height: 24px; border-radius: 8px;
+      background: var(--purple-bg); color: var(--purple);
+      font-size: 11.5px; font-weight: 900;
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .nc-acc-title { font-size: 13.5px; font-weight: 900; color: var(--ink-1); line-height: 1.3; }
+    .nc-acc-sub { font-size: 10.5px; font-weight: 700; color: var(--ink-3); margin-top: 1px; }
+    .nc-acc-chev { font-size: 12px; color: var(--ink-4); transition: transform 0.18s ease; flex-shrink: 0; }
+    details.nc-acc[open] .nc-acc-chev { transform: rotate(180deg); color: var(--purple); }
+    .nc-acc-body {
+      padding: 0 14px 14px;
+      border-top: 1px solid var(--line-soft);
+      font-size: 12px; color: var(--ink-2); line-height: 1.52;
+    }
+    .nc-item-row {
+      padding: 9px 0;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .nc-item-row:last-child { border-bottom: none; padding-bottom: 2px; }
+    .nc-item-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap;
+      margin-bottom: 3px;
+    }
+    .nc-item-name { font-size: 12.5px; font-weight: 800; color: var(--ink-1); }
+    .nc-item-desc { font-size: 11.5px; color: var(--ink-2); line-height: 1.48; }
+    .nc-item-meta { font-size: 10.8px; color: var(--ink-3); margin-top: 3px; }
+    .nc-warn-box {
+      background: #fff5f5; border: 1px solid #ffc9c9; border-radius: 12px;
+      padding: 10px 11px; margin-top: 10px; font-size: 11.5px; color: #9f1239; line-height: 1.5;
+    }
+    .nc-info-box {
+      background: var(--subtle); border: 1px solid var(--line); border-radius: 12px;
+      padding: 10px 11px; margin-top: 8px; font-size: 11.5px; color: var(--ink-2); line-height: 1.5;
+    }
+    .nc-tbl {
+      width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 11.5px;
+      border-radius: 10px; overflow: hidden; border: 1px solid var(--line);
+    }
+    .nc-tbl th {
+      background: #f1f5f9; color: var(--ink-2); font-weight: 800;
+      padding: 7px 6px; text-align: center; border-bottom: 1px solid var(--line);
+    }
+    .nc-tbl td {
+      padding: 7px 6px; text-align: center; border-bottom: 1px solid #f1f5f9;
+      color: var(--ink-1); font-weight: 600;
+    }
+    .nc-tbl tr:last-child td { border-bottom: none; }
+    .nc-ul { margin: 6px 0 0; padding-left: 16px; }
+    .nc-ul li { margin-bottom: 4px; font-size: 11.5px; line-height: 1.48; }
+    .nc-ul li:last-child { margin-bottom: 0; }
+    .nc-gift-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+    .nc-gift-chip {
+      padding: 3px 7px; border-radius: 7px; background: var(--subtle);
+      border: 1px solid var(--line); font-size: 10.5px; font-weight: 700; color: var(--ink-2);
+    }
+    .home-nc-banner {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      margin: 0 12px 10px; padding: 11px 14px;
+      background: linear-gradient(135deg, #f3f0ff 0%, #e8f3ff 100%);
+      border: 1px solid #d0bfff; border-radius: 16px;
+      cursor: pointer; box-shadow: var(--shadow-sm);
+    }
+
 </style>
 </head>
 <body>
@@ -1545,6 +1667,15 @@
               </label>
             </div>
           </div>
+
+          <!-- 1-Tap NC HQ Benefits Guide Banner -->
+          <label for="app-tab-wallet" data-sub-target="wseg-ben" data-sub-target2="benr-nc" class="home-nc-banner">
+            <div style="display:flex;align-items:center;gap:8px;min-width:0;">
+              <span class="badge b-purple">NC HQ · 26.12</span>
+              <span style="font-size:12.5px;font-weight:800;color:var(--ink-1);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">엔씨 임신·출산 혜택 총정리</span>
+            </div>
+            <span style="font-size:11.5px;font-weight:800;color:var(--purple);white-space:nowrap;">바로보기 ›</span>
+          </label>
 
           <!-- Active Couple Blueprint Summary Card -->
           <div class="ncard" id="homeBlueprintSummary">
@@ -8582,16 +8713,368 @@
       </div>
           </div>
 
-          <!-- 5C: SEGMENTED CORPORATE/GOV BENEFITS vs FETAL INSURANCE RIDERS -->
+          <!-- 5C: SEGMENTED NC HQ BENEFITS | CORPORATE/GOV BENEFITS | FETAL INSURANCE RIDERS -->
           <div id="wpanel-ben" class="w-subpanel">
-            <input type="radio" name="ben_grp_radio" id="benr-corp" class="sr-toggle" checked />
+            <input type="radio" name="ben_grp_radio" id="benr-nc" class="sr-toggle" checked />
+            <input type="radio" name="ben_grp_radio" id="benr-corp" class="sr-toggle" />
             <input type="radio" name="ben_grp_radio" id="benr-ins" class="sr-toggle" />
 
             <input type="radio" name="pol_mode_radio" id="polmode-cur" value="current2026" class="sr-toggle pol-mode-inp" checked />
             <input type="radio" name="pol_mode_radio" id="polmode-ref" value="reform2027" class="sr-toggle pol-mode-inp" />
-            <div class="chip-grid-2">
-              <label for="benr-corp" class="chip-lbl grid-chip">🏛️ 사내·정부·절세 혜택</label>
-              <label for="benr-ins" class="chip-lbl grid-chip">🛡️ 태아보험 9대 특약</label>
+            <div class="chip-grid-3">
+              <label for="benr-nc" class="chip-lbl grid-chip">💜 NC 사내혜택</label>
+              <label for="benr-corp" class="chip-lbl grid-chip">🏛️ 정부·현대·절세</label>
+              <label for="benr-ins" class="chip-lbl grid-chip">🛡️ 태아보험 9대</label>
+            </div>
+
+            <!-- 5C-1: NC HQ 임신·출산 혜택 총정리 -->
+            <div id="benp-nc" class="ben-grp-panel">
+              <div class="nc-hero-card">
+                <div class="flex-between">
+                  <span class="badge" style="background:rgba(255,255,255,0.18);color:#fff;">NC HQ 기준 · 2026-12 확인</span>
+                  <span style="font-size:11px;font-weight:800;color:#d0bfff;">Confluence HRP · nanowiki</span>
+                </div>
+                <div style="font-size:17px;font-weight:900;margin-top:6px;letter-spacing:-0.02em;">NC 임신·출산 혜택 총정리</div>
+                <div class="nc-hero-meta">
+                  출처: 휴가관리 / 휴직·복직 관리 / (1) 모성보호 근로시간 정책 / (2) 일 가정 양립 및 모성보호 지원제도 안내 / 경조사지원<br/>
+                  <span style="color:#ffd8a8;font-weight:700;">※ NC AX, NC QA, NC AI, 스튜디오 법인은 별도 페이지 있음</span>
+                </div>
+              </div>
+
+              <!-- 0. 가장 먼저 할 일 -->
+              <div class="nc-step0-card">
+                <div class="flex-between">
+                  <span class="badge b-amber">0. 가장 먼저 할 일 (필수)</span>
+                  <span class="badge b-gray">자기전결</span>
+                </div>
+                <div style="font-size:14px;font-weight:900;color:var(--ink-1);margin-top:5px;">출산예정일 등록</div>
+                <div style="font-size:11.5px;color:#92400e;font-weight:700;margin-top:2px;">출산예정일 등록이 승인돼야 모든 모성보호 제도가 적용됩니다.</div>
+                <div class="nc-path-pill">nano &gt; HR &gt; 근태 &gt; 단축근로/모성보호 근태 &gt; 출산예정일 등록</div>
+                <ul class="nc-ul" style="color:var(--ink-2);">
+                  <li><strong>첨부서류:</strong> 임신확인서 (임신확인일, 출산예정일, 단태아/다태아 여부 기재)</li>
+                  <li><strong>변동 시:</strong> 출산일이 바뀌거나 다태아로 진단이 바뀌면 담당자에게 메일로 서류 전달</li>
+                </ul>
+              </div>
+
+              <!-- 1. 임신 중 (임신한 본인) -->
+              <details class="nc-acc" open>
+                <summary class="nc-acc-sum">
+                  <div class="nc-acc-sum-left">
+                    <span class="nc-acc-num">1</span>
+                    <div>
+                      <div class="nc-acc-title">임신 중 (임신한 본인)</div>
+                      <div class="nc-acc-sub">하루 6시간 유급 단축 · 태아검진 · 주차 · 근로시간 제한</div>
+                    </div>
+                  </div>
+                  <span class="nc-acc-chev">▾</span>
+                </summary>
+                <div class="nc-acc-body">
+                  <div class="nc-item-row">
+                    <div class="nc-item-head">
+                      <span class="nc-item-name">임신기 단축근로</span>
+                      <div><span class="badge b-mint">줄어든 2h 유급</span> <span class="badge b-blue">자동 적용</span></div>
+                    </div>
+                    <div class="nc-item-desc">승인일부터 출산휴가 전날까지 <strong>하루 6시간(주 30시간)</strong> 자동 적용</div>
+                  </div>
+                  <div class="nc-item-row">
+                    <div class="nc-item-head">
+                      <span class="nc-item-name">태아검진시간</span>
+                      <div><span class="badge b-mint">유급</span> <span class="badge b-gray">자기전결·증빙없음</span></div>
+                    </div>
+                    <div class="nc-item-desc">28주까지 4주 1회 / 29~36주 2주 1회 / 37주 이후 매주 1회 (1회 최대 6시간). 미리 당겨 쓰거나 모아 쓸 수 없음</div>
+                    <div class="nc-item-meta">경로: nano 휴가관리</div>
+                  </div>
+                  <div class="nc-item-row">
+                    <div class="nc-item-head">
+                      <span class="nc-item-name">태아검진 추가 사용</span>
+                      <div><span class="badge b-mint">유급</span> <span class="badge b-purple">담당자 메일</span></div>
+                    </div>
+                    <div class="nc-item-desc">만 35세 이상, 다태아, 고위험 임신, 장애인 임산부 해당 시</div>
+                    <div class="nc-item-meta">신청: 담당자 메일 (예약 캡처 등 첨부)</div>
+                  </div>
+                  <div class="nc-item-row">
+                    <div class="nc-item-head">
+                      <span class="nc-item-name">임신 중 육아휴직</span>
+                      <div><span class="badge b-amber">무급 (고용센터 급여)</span></div>
+                    </div>
+                    <div class="nc-item-desc">출산 전 선사용 가능 (분할 횟수에 미포함)</div>
+                    <div class="nc-item-meta">경로: nano 휴·복직</div>
+                  </div>
+                  <div class="nc-item-row">
+                    <div class="nc-item-head">
+                      <span class="nc-item-name">유사산휴가</span>
+                      <div><span class="badge b-mint">60일 유급·이후 고용센터</span></div>
+                    </div>
+                    <div class="nc-item-desc">15주까지 10일 / 16~21주 30일 / 22~27주 60일 / 28주 이후 90일 (달력 기준)</div>
+                    <div class="nc-item-meta">신청: 담당자 메일 (유사산확인서)</div>
+                  </div>
+                  <div class="nc-item-row">
+                    <div class="nc-item-head">
+                      <span class="nc-item-name">임산부 주차 · 여성휴게실</span>
+                      <div><span class="badge b-gray">주차 위키 / 자유이용</span></div>
+                    </div>
+                    <div class="nc-item-desc"><strong>임산부 주차:</strong> 임신 확인 후 출산예정월 말일까지 (주차 위키 신청)<br/><strong>여성휴게실:</strong> 휴식·착유 공간 (신청 없이 이용)</div>
+                  </div>
+
+                  <div class="nc-warn-box">
+                    <strong>⚠️ 임신 중 근로시간 제한 &amp; 급여 차감 주의</strong>
+                    <ul class="nc-ul" style="color:#9f1239;">
+                      <li>하루 8시간 초과 근로 금지 (<strong>8시간이 되면 Screen Lock</strong>)</li>
+                      <li>야간(22~06시), 휴일, DayOff 근로 금지 / 코어타임 미적용</li>
+                      <li>유연출퇴근 가능 (하루 최대 8시간)</li>
+                      <li><strong>2026-07-01 이후 출산예정일 등록 시 '월 최소 근로시간'(하루 6시간 × 근로일수) 신설:</strong>
+                        미달하면 급여 차감 · 6~8시간 근무 시 기본급 전액 지급(연장수당 없음) · 월 기본 근로시간(8h 기준) 채우면 DayOff 및 추가 근로 불가</li>
+                      <li>단축근로 시작 월은 전후로 근로시간을 따로 계산 → <strong>시작 전 근로시간이 모자라지 않게 관리</strong></li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+
+              <!-- 2. 출산 (임신한 본인) -->
+              <details class="nc-acc" open>
+                <summary class="nc-acc-sum">
+                  <div class="nc-acc-sum-left">
+                    <span class="nc-acc-num">2</span>
+                    <div>
+                      <div class="nc-acc-title">출산전후휴가 (임신한 본인)</div>
+                      <div class="nc-acc-sub">단태아 90일 · 미숙아 100일 · 다태아 120일</div>
+                    </div>
+                  </div>
+                  <span class="nc-acc-chev">▾</span>
+                </summary>
+                <div class="nc-acc-body">
+                  <table class="nc-tbl">
+                    <thead>
+                      <tr><th>구분</th><th>총 일수</th><th>유급 + 무급</th><th>출산 후 최소</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>단태아</strong></td><td>90일</td><td>60 + 30일</td><td>45일</td></tr>
+                      <tr><td><strong>미숙아</strong></td><td>100일</td><td>60 + 40일</td><td>55일</td></tr>
+                      <tr><td><strong>다태아</strong></td><td>120일</td><td>75 + 45일</td><td>60일</td></tr>
+                    </tbody>
+                  </table>
+                  <div class="nc-path-pill" style="margin-top:9px;">nano &gt; HR &gt; 근태 &gt; 휴가 관리 &gt; 출산전후휴가</div>
+                  <div style="font-size:11px;color:var(--ink-3);margin-bottom:6px;">실장급 전결 · 첨부: 소견서 또는 임신확인서</div>
+                  <ul class="nc-ul">
+                    <li>달력 기준 계산, DayOff 중 사용 가능 / 조기 복귀·휴가 포기 불가(법 강행규정)</li>
+                    <li><strong>출산일 필수 포함:</strong> 실제 출산일이 정해지면 담당자에게 회신해 일정 조정</li>
+                    <li><strong>분할 사용(증빙 필요):</strong> 유산·사산 경험 / 신청 당시 만 40세 이상 / 유산·사산 위험 진단서</li>
+                    <li><strong>미숙아(+10일):</strong> 37주 미만 또는 2.5kg 미만이면서 출생 후 24시간 내 NICU 입원 (출생증명서 + NICU 입원확인서 회신)</li>
+                    <li><strong>무급 기간 급여:</strong> 고용센터 출산휴가 급여(상한 <strong>220만 원</strong>, 고용보험 180일 이상, HR 확인서 접수 후 본인이 종료일부터 12개월 내 신청)</li>
+                  </ul>
+                </div>
+              </details>
+
+              <!-- 3. 출산 후 1년 (산후) -->
+              <details class="nc-acc">
+                <summary class="nc-acc-sum">
+                  <div class="nc-acc-sum-left">
+                    <span class="nc-acc-num">3</span>
+                    <div>
+                      <div class="nc-acc-title">출산 후 1년 (산후 보호)</div>
+                      <div class="nc-acc-sub">육아시간(수유시간) 30분×2회 · 10시간 Screen Lock</div>
+                    </div>
+                  </div>
+                  <span class="nc-acc-chev">▾</span>
+                </summary>
+                <div class="nc-acc-body">
+                  <div class="nc-item-row">
+                    <div class="nc-item-head">
+                      <span class="nc-item-name">육아시간 (수유시간)</span>
+                      <div><span class="badge b-mint">유급</span> <span class="badge b-gray">자기전결</span></div>
+                    </div>
+                    <div class="nc-item-desc">출산 후 1년간 <strong>하루 2회, 각 30분 유급</strong> (nano 휴가관리)<br/>※ 근무시간 안에서만 사용 가능 (출근 전·퇴근 후에 걸치면 자동 취소)</div>
+                  </div>
+                  <div class="nc-item-row">
+                    <div class="nc-item-head">
+                      <span class="nc-item-name">산후 근로시간 제한</span>
+                      <span class="badge b-coral">10h Screen Lock</span>
+                    </div>
+                    <ul class="nc-ul">
+                      <li>연장근로: 하루 2시간 · 주 6시간 · 연 150시간 한도</li>
+                      <li>야간·휴일 근로 금지 / 하루 10시간 도달 시 Screen Lock / 코어타임 미적용</li>
+                      <li>유산·사산한 경우에도 1년간 동일 보호 적용</li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+
+              <!-- 4. 육아휴직 · 육아기 단축근로 (남녀 공통) -->
+              <details class="nc-acc">
+                <summary class="nc-acc-sum">
+                  <div class="nc-acc-sum-left">
+                    <span class="nc-acc-num">4</span>
+                    <div>
+                      <div class="nc-acc-title">육아휴직 · 육아기 단축근로 (남녀 공통)</div>
+                      <div class="nc-acc-sub">법정 1년(+6개월)+재량 1년 · 단기 육아휴직 · 단축근로</div>
+                    </div>
+                  </div>
+                  <span class="nc-acc-chev">▾</span>
+                </summary>
+                <div class="nc-acc-body">
+                  <div class="nc-item-row">
+                    <div class="nc-item-head">
+                      <span class="nc-item-name">육아휴직 (근속 6개월 이상 · 만 8세/초2 이하)</span>
+                      <span class="badge b-purple">C.C장급 전결</span>
+                    </div>
+                    <div class="nc-path-pill">nano &gt; HR &gt; 근태 &gt; 휴·복직</div>
+                    <div style="font-size:11px;color:var(--ink-3);margin-bottom:5px;">첨부: 가족관계증명서 (임신 중이면 임신확인서)</div>
+                    <ul class="nc-ul">
+                      <li><strong>법정 육아휴직:</strong> 자녀 1명당 1년(3회 분할), 부모 각 3개월+·한부모·중증장애아동 부모 시 <strong>6개월 연장</strong></li>
+                      <li><strong>재량 육아휴직(NC 자체):</strong> 법정 1년 소진 후 <strong>추가 1년 (무급)</strong></li>
+                      <li>부부 동시 사용 가능 / 쌍둥이는 자녀별 각각 사용 가능</li>
+                      <li><strong>고용센터 급여:</strong> 1~3개월 100%(상한 250만) / 4~6개월 100%(상한 200만) / 7개월~ 80%(상한 160만)<br/>
+                        · <strong>6+6 부모육아휴직제:</strong> 첫 6개월 100% (250→250→300→350→400→450만)<br/>
+                        · <strong>한부모:</strong> 첫 3개월 100% (상한 300만) / 급여 수급 위해 <strong>1회 30일 이상 권장</strong></li>
+                      <li><strong>단기 육아휴직 (2026-08-20 시행):</strong> 연 1회, 1주·2주 단위(방학·휴원·휴교·자녀 질병), 7일 이상 급여 지원</li>
+                    </ul>
+                  </div>
+                  <div class="nc-item-row">
+                    <div class="nc-item-head">
+                      <span class="nc-item-name">육아기 단축근로 (만 12세/초6 이하)</span>
+                      <span class="badge b-blue">하루 3~7시간</span>
+                    </div>
+                    <ul class="nc-ul">
+                      <li>최대 1년(1개월 이상 분할) + 미사용 법정 육아휴직 기간의 <strong>2배 추가(최대 2년)</strong></li>
+                      <li><strong>일정:</strong> 시작 30일 전 부서 협의 → 시작 2주 전까지 결재 완료</li>
+                      <li><strong>급여(무급→고용센터):</strong> 최초 주 10시간분 통상임금 100%(상한 250만) / 나머지 80%(상한 160만)</li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+
+              <!-- 5. 배우자(남사우)용 -->
+              <details class="nc-acc">
+                <summary class="nc-acc-sum">
+                  <div class="nc-acc-sum-left">
+                    <span class="nc-acc-num">5</span>
+                    <div>
+                      <div class="nc-acc-title">배우자(남사우)용</div>
+                      <div class="nc-acc-sub">출산휴가 20일 · 산전 육아휴직 · 유사산휴가</div>
+                    </div>
+                  </div>
+                  <span class="nc-acc-chev">▾</span>
+                </summary>
+                <div class="nc-acc-body">
+                  <div class="nc-item-row">
+                    <div class="nc-item-head">
+                      <span class="nc-item-name">배우자 출산전후휴가</span>
+                      <span class="badge b-mint">유급 20일</span>
+                    </div>
+                    <div class="nc-item-desc">0.5일 단위 분할 가능 · 출산예정일 50일 전부터 사용 가능(2026-09-18 시행). 출산 전 신청 시 신청일부터, 출산 후 신청 시 출생일부터 1년 내 사용 (미사용 소멸·수당 없음, DayOff 중 불가)</div>
+                    <div class="nc-path-pill">nano &gt; 워크라이프 &gt; 복지지원 &gt; 경조 &gt; '출산' 등록 → nano 휴가관리 경조휴가 신청</div>
+                    <div class="nc-item-meta">출생증명서·주민등록등본 사후 첨부 가능</div>
+                  </div>
+                  <div class="nc-item-row">
+                    <div class="nc-item-head">
+                      <span class="nc-item-name">배우자 산전 육아휴직</span>
+                      <span class="badge b-blue">2026-09-18 시행</span>
+                    </div>
+                    <div class="nc-item-desc">배우자가 유산·조산 위험 임신 중일 때 사용 가능 (가족관계증명서 + 진단서 필요, 분할 횟수 미포함)</div>
+                  </div>
+                  <div class="nc-item-row">
+                    <div class="nc-item-head">
+                      <span class="nc-item-name">배우자 유사산휴가</span>
+                      <span class="badge b-gray">최대 5일 (유급3+무급2)</span>
+                    </div>
+                    <div class="nc-item-desc">2026-09-18 시행 · 유사산일부터 20일 안에 청구</div>
+                  </div>
+                </div>
+              </details>
+
+              <!-- 6. 난임 (남녀 공통) -->
+              <details class="nc-acc">
+                <summary class="nc-acc-sum">
+                  <div class="nc-acc-sum-left">
+                    <span class="nc-acc-num">6</span>
+                    <div>
+                      <div class="nc-acc-title">난임치료휴가 (남녀 공통)</div>
+                      <div class="nc-acc-sub">연 6일 (유급 4일 + 무급 2일, 2026-11-27 확대)</div>
+                    </div>
+                  </div>
+                  <span class="nc-acc-chev">▾</span>
+                </summary>
+                <div class="nc-acc-body">
+                  <ul class="nc-ul" style="margin-top:8px;">
+                    <li><strong>일수:</strong> 1년 6일 — <strong>유급 4일 + 무급 2일</strong> (2026-11-27 시행, 이전 유급 2일)</li>
+                    <li><strong>사용 범위:</strong> 인공수정·체외수정 시술일 및 안정기, 검사·배란유도 준비 과정, 배우자 치료 동행</li>
+                    <li><strong>신청:</strong> 담당자에게 메일로 희망 일자와 증빙(진단서·예약증·영수증 등) 전달 (동행 시 가족관계증명서 추가)</li>
+                    <li>DayOff 중 사용 불가</li>
+                  </ul>
+                </div>
+              </details>
+
+              <!-- 7. 출산 경조 -->
+              <details class="nc-acc">
+                <summary class="nc-acc-sum">
+                  <div class="nc-acc-sum-left">
+                    <span class="nc-acc-num">7</span>
+                    <div>
+                      <div class="nc-acc-title">출산 경조 (경조사지원, 2026 기준)</div>
+                      <div class="nc-acc-sub">경조금 50만 원 + 경조물품 1종 선택</div>
+                    </div>
+                  </div>
+                  <span class="nc-acc-chev">▾</span>
+                </summary>
+                <div class="nc-acc-body">
+                  <table class="nc-tbl">
+                    <thead>
+                      <tr><th>구분</th><th>경조휴가</th><th>경조금</th><th>경조물품</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>본인 출산</strong></td><td>90일 (출산휴가)</td><td><strong style="color:var(--blue);">500,000원</strong></td><td>1개 선택</td></tr>
+                      <tr><td><strong>배우자 출산</strong></td><td>20일</td><td><strong style="color:var(--blue);">500,000원</strong></td><td>1개 선택</td></tr>
+                    </tbody>
+                  </table>
+                  <div style="font-size:11px;color:var(--ink-3);margin-top:5px;">※ 다태아도 단태아와 같은 금액 지급</div>
+
+                  <div class="nc-info-box">
+                    <strong>🎁 경조물품 (택 1)</strong>
+                    <div class="nc-gift-chips">
+                      <span class="nc-gift-chip">화환(꽃)</span><span class="nc-gift-chip">쌀화환(10kg)</span><span class="nc-gift-chip">쌀 10kg × 2</span>
+                      <span class="nc-gift-chip">과일바구니</span><span class="nc-gift-chip">꽃바구니</span><span class="nc-gift-chip">꽃바구니+케이크</span>
+                      <span class="nc-gift-chip">동양란</span><span class="nc-gift-chip">서양란</span><span class="nc-gift-chip">가지마루팬더</span>
+                      <span class="nc-gift-chip">스투키</span><span class="nc-gift-chip">산세베리아</span><span class="nc-gift-chip">금전수</span><span class="nc-gift-chip">뱅갈나무</span>
+                    </div>
+                    <div style="font-size:11px;color:#b45309;font-weight:700;margin-top:6px;">💡 쌀화환은 높이 약 1.8m라 집 수령이 어려울 수 있음 → 쌀만 원하면 '쌀 박스' 선택!</div>
+                  </div>
+
+                  <div class="nc-path-pill" style="margin-top:8px;">PC: nano &gt; 워크라이프 &gt; 복지지원 &gt; 경조사<br/>모바일: 나노 앱 &gt; 복지 &gt; 경조사</div>
+                  <ul class="nc-ul">
+                    <li><strong>증빙:</strong> 출생증명서 또는 주민등록등본 (본인~자녀 관계 확인 필수)</li>
+                    <li><strong>신청 기한:</strong> 본인 출산 제한 없음('23년 이후) / 배우자 출산 50일 전~출산 후 3개월</li>
+                    <li><strong>지급:</strong> 최종 승인 후 최대 1개월 내 (개인형 법인카드 정산 계좌 별도 보유 시 해당 계좌 입금)</li>
+                    <li><strong>문의:</strong> 경조사DL <code>ncfamilyoccasion@ncsoft.com</code></li>
+                  </ul>
+                </div>
+              </details>
+
+              <!-- 8. 기타 & 문의 -->
+              <details class="nc-acc">
+                <summary class="nc-acc-sum">
+                  <div class="nc-acc-sum-left">
+                    <span class="nc-acc-num">8</span>
+                    <div>
+                      <div class="nc-acc-title">기타 복지 · 연차 이월 · 문의처</div>
+                      <div class="nc-acc-sub">웃는땅콩 300명 · 메디컬플랜 · HR Partner팀</div>
+                    </div>
+                  </div>
+                  <span class="nc-acc-chev">▾</span>
+                </summary>
+                <div class="nc-acc-body">
+                  <ul class="nc-ul" style="margin-top:8px;">
+                    <li><strong>웃는땅콩 어린이집:</strong> 만 1~5세, 정원 300명 (R&amp;D센터 200명, 알파리움타워 100명), 전자추첨 입소 · 원아 재원 중 퇴소 전까지 어린이집 주차 지원</li>
+                    <li><strong>건강·심리:</strong> 메디컬플랜(본인·가족 의료비), 사내 심리상담실</li>
+                    <li><strong>연차 이월:</strong> 하반기(7월 이후) 출산휴가·육아휴직으로 미소진한 연차는 다음 해로 이월</li>
+                    <li><strong>휴직 중 복리후생:</strong> 원칙적으로 동일 적용 (재직 요건이 있는 제도는 일부 제외)</li>
+                  </ul>
+                  <div class="nc-info-box" style="background:var(--purple-bg);border-color:#d0bfff;">
+                    <strong>📞 NC HQ 담당 문의처</strong><br/>
+                    · 모성보호·휴가·휴직: <strong>HR Partner팀 ☎0330 / ☎0414</strong><br/>
+                    · 경조사: <strong>경조사DL</strong> (<a href="mailto:ncfamilyoccasion@ncsoft.com" style="color:var(--purple);text-decoration:underline;">ncfamilyoccasion@ncsoft.com</a>)
+                  </div>
+                </div>
+              </details>
             </div>
 
             <div id="benp-corp" class="ben-grp-panel">
@@ -8614,8 +9097,11 @@
                   첫째 축하금 <strong>300만(전액 비과세)</strong> + 바우처 <strong>50만</strong> + 만 4~5세 교육비 <strong>240만</strong> + 취학 바우처 <strong>50만</strong>
                 </div>
                 <div class="card-tip-box">
-                  <strong>💜 엔씨소프트 복리후생 (<a href="https://careers.ncsoft.com/nclife/benefits" target="_blank" rel="noopener noreferrer" style="color:var(--blue);text-decoration:underline;">NC 공식</a>)</strong><br/>
-                  가족 단체실손(NC 메디컬 플랜) + 사옥 메디컬센터·착유실 + 코어타임(10~15시) 유연근무제 + <strong>웃는땅콩</strong> 어린이집
+                  <div class="flex-between" style="margin-bottom:3px;">
+                    <strong>💜 엔씨소프트 HQ (2026-12 확인)</strong>
+                    <label for="benr-nc" style="font-size:11px;font-weight:800;color:var(--purple);cursor:pointer;">전체 총정리 보기 ›</label>
+                  </div>
+                  출산 경조금 <strong>50만+경조물품</strong> · 임신 전 기간 <strong>하루 6h 유급 단축</strong> · 가족 메디컬플랜 · 사내 심리상담실 · <strong>웃는땅콩(300명)</strong> 어린이집
                 </div>
                 <div class="card-tip-box">
                   <strong>💚 맞벌이 보육수당 &amp; 증여 비과세 (<a href="https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1347702&mi=6489" target="_blank" rel="noopener noreferrer" style="color:var(--blue);text-decoration:underline;">국세청</a>)</strong><br/>
@@ -8810,7 +9296,7 @@
         <div class="grid-2" style="margin-bottom:10px;">
           <div>
             <label style="font-size:11px;font-weight:800;color:var(--ink-3);">👶 아기 태명</label>
-            <input type="text" id="setNickInp" class="app-input" style="margin-top:4px;" value="한방이" />
+            <input type="text" id="setNickInp" class="app-input" style="margin-top:4px;" value="여름이" />
           </div>
           <div>
             <label style="font-size:11px;font-weight:800;color:var(--ink-3);">📅 출산 예정일</label>
@@ -8910,6 +9396,7 @@
         <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:8px;">
           <label for="app-tab-journey" data-sub-target="jseg-flow" data-close-search="1" class="chip-lbl">⚡ 6~7주 골든타임</label>
           <label for="app-tab-care" data-sub-target="cseg-pp" data-close-search="1" class="chip-lbl">🏥 조리원 17곳</label>
+          <label for="app-tab-wallet" data-sub-target="wseg-ben" data-sub-target2="benr-nc" data-close-search="1" class="chip-lbl" style="border-color:#d0bfff;color:var(--purple);background:var(--purple-bg);">💜 NC 임신·출산 혜택</label>
           <label for="app-tab-wallet" data-sub-target="wseg-ben" data-close-search="1" class="chip-lbl">🛡️ 태아보험·복지</label>
           <label for="app-tab-journey" data-sub-target="jseg-vac" data-close-search="1" class="chip-lbl">💉 헥사심·RSV 접종</label>
           <label for="app-tab-wallet" data-sub-target="wseg-leave" data-close-search="1" class="chip-lbl">💼 6+6 급여계산</label>
@@ -8934,7 +9421,7 @@
     const CHAPTER_MAP = {"ch1": ["c01", "c02", "c03", "c05", "c06", "c09", "c77", "c04", "c78"], "ch2": ["c10", "c07", "c08", "c53", "c54", "c67", "c79", "c81", "c11", "c12", "c80", "c82", "c66"], "ch3": ["c13", "c55", "c83", "c14", "c15", "c49", "c68", "c84", "c85", "c86", "c16"], "ch4": ["c89", "c19", "c18", "c87", "c50", "c56", "c17", "c88", "c20", "c21", "c22"], "ch5": ["c69", "c90", "c23", "c91"], "ch6": ["c24", "c92", "c51", "c57", "c71", "c25", "c26", "c58", "c70", "c93", "c95"], "ch7": ["c27", "c94", "c96", "c28"], "ch8": ["c29", "c33", "c30", "c31", "c72", "c59", "c97", "c52"], "ch9": ["c32", "c34", "c35", "c101", "c36", "c60", "c61", "c98", "c99", "c73", "c100"], "ch10": ["c62", "c37", "c38", "c39", "c41", "c42", "c43", "c102", "c105", "c40", "c44", "c104", "c106"], "ch11": ["c63", "c45", "c75", "c65", "c74", "c46", "c103", "c64", "c47", "c48", "c108", "c107", "c76"]};
 
     const DEFAULT_STATE = {
-      babyNickname: '한방이',
+      babyNickname: '여름이',
       dueDate: '2027-07-24',
       diagCarePriority: 'high_risk_nicu',
       diagPostpartumStyle: 'bundang_medical',
@@ -9431,7 +9918,7 @@
       const curW = days >= 0 ? Math.floor(days / 7) : 6;
       const curD = days >= 0 ? (days % 7) : 4;
 
-      document.getElementById('homeMeetHeadline').textContent = `${state.babyNickname || '한방이'}와 만난 지`;
+      document.getElementById('homeMeetHeadline').textContent = `${state.babyNickname || '여름이'}와 만난 지`;
       document.getElementById('homeWeekTxt').textContent = (days >= 0 && days <= 294) ? `${curW}주 ${curD}일차` : `D-${Math.max(0, dDay)}`;
       document.getElementById('homeDdayTxt').textContent = dDay >= 0 ? `D-${dDay}` : `D+${Math.abs(dDay)}`;
 
@@ -10069,6 +10556,11 @@
           const targetId = subJump.getAttribute('data-sub-target');
           const subRadio = document.getElementById(targetId);
           if (subRadio) subRadio.checked = true;
+          const targetId2 = subJump.getAttribute('data-sub-target2');
+          if (targetId2) {
+            const subRadio2 = document.getElementById(targetId2);
+            if (subRadio2) subRadio2.checked = true;
+          }
           if (subJump.hasAttribute('data-close-search')) {
             const srch = document.getElementById('modal-search-toggle');
             if (srch) srch.checked = false;
@@ -10181,7 +10673,7 @@
 
       // Settings & Download Actions
       document.getElementById('applySettingsBtn').onclick = () => {
-        state.babyNickname = document.getElementById('setNickInp').value.trim() || '한방이';
+        state.babyNickname = document.getElementById('setNickInp').value.trim() || '여름이';
         state.dueDate = document.getElementById('setDueInp').value || '2027-07-24';
         state.momWage = Number(document.getElementById('setMomWageInp').value) || 450;
         state.dadWage = Number(document.getElementById('setDadWageInp').value) || 480;
@@ -10237,6 +10729,22 @@
             hits.push({ tab: 'app-tab-care', sub: 'cseg-shop', badge: `여름용품 · ${s.smartP}만`, title: s.name });
           }
         });
+        const NC_SEARCH_ITEMS = [
+          { kw: '출산예정일 등록 임신확인서 자기전결 단축근로 모성보호 nano', title: '[NC HQ] 0. 출산예정일 등록 (가장 먼저 필수)' },
+          { kw: '임신기 단축근로 6시간 태아검진 유사산휴가 임산부 주차 여성휴게실 screen lock 월 최소 근로시간', title: '[NC HQ] 1. 임신 중 혜택 & 근로시간 제한' },
+          { kw: '출산전후휴가 단태아 90일 미숙아 100일 다태아 120일 nicu 220만 실장급', title: '[NC HQ] 2. 출산전후휴가 (90/100/120일)' },
+          { kw: '산후 육아시간 수유시간 30분 10시간 screen lock 연장근로', title: '[NC HQ] 3. 출산 후 1년 (수유시간·근로제한)' },
+          { kw: '육아휴직 재량 육아휴직 단기 육아휴직 육아기 단축근로 6+6 cc장', title: '[NC HQ] 4. 육아휴직 · 육아기 단축근로' },
+          { kw: '배우자 남사우 출산전후휴가 20일 산전 육아휴직 유사산휴가', title: '[NC HQ] 5. 배우자(남사우)용 혜택' },
+          { kw: '난임 난임치료휴가 유급 4일 무급 2일 인공수정 체외수정', title: '[NC HQ] 6. 난임치료휴가 (연 6일)' },
+          { kw: '출산 경조 경조금 50만원 경조물품 쌀화환 쌀박스 ncfamilyoccasion', title: '[NC HQ] 7. 출산 경조금 50만 원 & 경조물품' },
+          { kw: '웃는땅콩 어린이집 300명 메디컬플랜 심리상담실 연차 이월 hr partner 0330 0414', title: '[NC HQ] 8. 웃는땅콩·연차 이월·문의처' }
+        ];
+        NC_SEARCH_ITEMS.forEach((n) => {
+          if (`${n.kw} ${n.title}`.toLowerCase().includes(q)) {
+            hits.push({ tab: 'app-tab-wallet', sub: 'wseg-ben', sub2: 'benr-nc', badge: '💜 NC HQ 혜택', title: n.title });
+          }
+        });
         qList.innerHTML = hits.slice(0, 8).map((h, i) => `
           <button type="button" class="compact-item-card" style="text-align:left;margin:0;" data-qhit="${i}">
             <span class="badge b-blue">${escHtml(h.badge)}</span>
@@ -10250,6 +10758,7 @@
             document.getElementById('modal-search-toggle').checked = false;
             document.getElementById(h.tab).checked = true;
             if (h.sub) document.getElementById(h.sub).checked = true;
+            if (h.sub2) document.getElementById(h.sub2).checked = true;
             if (h.chap) document.getElementById(h.chap).checked = true;
             if (typeof h.week === 'number') {
               jumpCalendarToWeek(h.week, parseYmd(state.dueDate));
